@@ -50,7 +50,7 @@ I'm currently a **Software Engineer II at [FICO](https://www.fico.com/)**, build
 ## 🧰 Tech Stack
 
 ### Languages
-![Java](https://img.shields.io/badge/Java%208%20%7C%2011%20%7C%2017%20%7C%2021-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Java](https://img.shields.io/badge/Java%208%20%7C%2011-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ### Backend & Frameworks
